@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s ease-out;
+}
+
+:root {
+    /*Cores*/
+    --cor-escura: #1E1D1C;
+    --cor-verdePrincipal: #90B2A6;
+    --cor-VerdeDestaque: #385139;
+    --cor-branca: #FAFAFA;
+
+    /*Gradiente*/
+    --gradiente-GreenToBlack: linear-gradient(to bottom,#90B2A6,#1E1D1C);
+    --gradiente-BlackToGreen: linear-gradient(to bottom,#1E1D1C,#90B2A6,#90B2A6,#1E1D1C);
+}
+
+
+
+
+
